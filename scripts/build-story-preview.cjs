@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path');
+global.window=global;
+const brand=require('../assets/brand.js');
+const M=require('../model.js');
+const {renderExperience,EXPERIENCE_CSS}=require('../renderer.js');
+require('../assets/presets.js');require('../assets/export-fonts.js');
+const id=process.argv[3]||'letter-story';
+const p=M.template(id);
+const safe=x=>JSON.stringify(x).replace(/</g,'\\u003c');
+const css=EXPERIENCE_CSS.replace(/@font-face\{[^}]+\}/g,'')+global.FEEL_FONT_CSS;
+const html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+brand.faviconTag()+'<title>'+p.title+'</title><style>html,body{margin:0;min-height:100%}#experience{min-height:100vh}'+css+'</style></head><body>'+brand.scriptTag()+'<main id="experience"></main><script>const EXPERIENCE_CSS='+safe(EXPERIENCE_CSS)+';window.FEEL_IMAGES='+safe(global.FEEL_IMAGES)+';window.FEEL_FONT_CSS='+safe(global.FEEL_FONT_CSS)+';const renderExperience='+renderExperience.toString().replace(/<\/script/gi,'<\\/script')+';FEEL_BRAND.ready(()=>renderExperience(document.getElementById("experience"),'+safe(p)+'));<\/script></body></html>';
+const out=process.argv[2]||path.resolve(__dirname,'../FEEL-Storybook-Preview.html');
+fs.writeFileSync(out,html);
+console.log('Created '+out+' ('+Buffer.byteLength(html)+' bytes)');

@@ -1,6 +1,6 @@
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
-let doc=read('index.html');
+let doc=read('index.html').replace('<script src="assets/brand.js"></script>',require('../assets/brand.js').scriptTag());
 const fonts=[['Studio','dm.ttf',400],['Studio','dm-bold.ttf',700],['Editorial','cormorant.ttf',400]];
 const css=read('studio.css').replace(/@font-face\{[^}]+\}/g,'')+fonts.map(([name,file,weight])=>'@font-face{font-family:'+name+';font-weight:'+weight+';src:url(data:font/ttf;base64,'+fs.readFileSync(path.join(root,'assets',file)).toString('base64')+')}').join('');
 doc=doc.replace('<link rel="stylesheet" href="studio.css">','<style>'+css+'</style>').replace(/<script defer src="[^"]+"><\/script>/g,'');
