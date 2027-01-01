@@ -1,6 +1,6 @@
-# FEEL Studio — v3.2
+# FEEL Studio — v4.2.2 · The Art of Feeling
 
-A zero-dependency emotion-based website creator. Design layered, interactive personal experiences with precise canvas geometry, media, themes, scenes and custom actions. No installation, sign-in, npm, API key or paid backend is required.
+A zero-dependency emotion-based website creator. Design layered, interactive personal experiences with precise canvas geometry, media, themes, scenes and custom actions. The offline editor and GitHub Pages version require no installation, sign-in, npm, API key or backend. Optional hosted publishing requires a configured publishing server.
 
 ## Try FEEL immediately
 
@@ -8,7 +8,88 @@ Extract the GitHub ZIP and open `index.html` in Chrome or Edge. To build an all-
 
 The first-run guided tour explains presets, resizing, layers, styling, FEEL Cinema, Magic Moments, scratchbooks, stationery, reusable components, preview, quality checks and sharing. Reopen the searchable guide anytime from **Studio guide** (desktop), **Help** (mobile toolbar), or **Help** in creator Preview. These creator controls never appear in a shared recipient experience. Your existing drafts are retained where your browser and origin allow; back up projects as JSON before upgrading/moving files.
 
-## New in v3.2 — FEEL identity and opening experience
+## New in v4.2.2 — Authentic wax seals and compact scrolls
+
+- Removed the built-in four-point sparkle motif throughout the editor, presets, effects, stationery and recipient experience. Five-point astronomical stars, hearts and other meaningful decorations remain; legacy decoration fields migrate without changing author-written messages.
+- Four original pressed-wax stamp assets (heart, five-point star, rose, royal crest) replace the flat badges. Envelope wax colour remains editable. Opened royal scrolls default to no stamp; choose one in Message settings if desired.
+- Royal scrolls start compact with a portrait minimum height and centered content. More writing expands the parchment vertically while keeping it between the rollers. Explicit alignment settings are respected.
+- The gift review includes short, normal and long scrolls and a message stamp selector.
+
+## New in v4.2.1 — Royal scroll proportions
+
+- Royal parchment stays portrait-shaped for every message, with paper width constrained to the burgundy shaft between the gold finials. Long text grows vertically; the lower roller moves with the paper. The review includes short, normal and long examples.
+
+## New in v4.2 — Gift interaction polish
+
+- The keepsake artwork is contained in its own stage; the action sits outside that stage.
+- Royal stationery on a letter or message envelope features a tied burgundy-and-gold scroll. The cord releases, the scroll progressively unrolls, and the message fades in. Scene-navigation envelopes are unchanged.
+- Flat woven ribbon strips and the bow share the Box materials → Ribbon & bow colour, with individual cloth texture retained.
+- New reasons flowers have seven messages by default. Select 1–12 in the Petals to reveal control; existing notes are preserved until explicitly changed.
+- Flower-note opening now sequences the wax-seal envelope and paper-fold animation, with reduced-motion alternatives.
+- Review the actual renderer in **FEEL-Gift-Review-v4.2.2.html**. Its device buttons, ribbon colour picker and petal count are for testing.
+
+## New in v4.1 — Tactile gift repairs and canvas grouping
+
+- Interactive bouquets use a contained, proportional artboard, gathered stem ends, and a new photographed kraft-paper cone and satin bow. All three arrangements and 1–12 flowers fit inside the object; existing stem controls and ready-made bouquets remain.
+- Reasons flower has 15 realistic petals; pick any petal to reveal the next configured note. Picked petals detach. The number of notes no longer determines the physical flower silhouette.
+- Journal opens around its spine and turns pages, with notes written on the two paper leaves. Jar uses a separate cap, pulled rolled note and progressive scroll reveal.
+- Memory box uses fabric bow artwork and separately moving ribbon and lid. A normal Letter and gift envelope animate flap opening before the fold panels open. Scroll messages advance a cylindrical roll edge. Reduced-motion settings suppress the new animations.
+- **Group:** Select an element, click Group above the canvas, tap or Shift-click more elements, then click Group again. Ungroup removes the shared membership without changing element positions. Both Simple and Studio support grouping. Locked group members protect the group against dragging apart. Existing individual resize and rotation controls remain individual.
+- For a fast visual review, open the separately supplied **FEEL-Gift-Review-v4.1.html**. It uses the same recipient renderer and real presets, without opening the editor.
+
+## New in v4.0 — Gifts, original artwork and adaptive layouts
+
+### Create gifts in any format
+
+- **Presets → Gifts**: choose A Bouquet Just for You, The Box of Little Things, A Botanical Letter or The Pocket Journal. Preview first, then use the design. A fourth Gifts format opens a standalone experience; switching formats preserves scene contents.
+- **Elements → Gifts & keepsakes**: insert a living bouquet, memory box, layered bouquet or individual interactive keepsake into Canvas, Storybook or Cinema. Select it and edit **Content**. The message tab provides the existing paper materials, actual handwriting and signature uploads.
+- **Living bouquet**: tap or pull a flower, open its envelope, read the letter, then fold and return. Each completed flower disappears. Reveal the final letter after every note, optionally allow skip, and choose how the gift continues. The flower-name list is an accessible alternative if stems overlap visually.
+- **Memory box**: untie the ribbon, lift the lid, open individual keepsakes and return them. The final letter unlocks when keepsakes have been discovered; the creator can allow a shortcut. Reset to start again. Customize all object messages, prepared photos, dates, notes, object sequence, box/lining/ribbon colors, and final letter.
+- **20 keepsake types**: photograph, little journal, postcard, pocket watch, constellation, map, coffee invitation, bottle, ticket, coupon, music record, reasons flower, reason jar, airplane, candle, locket, cake, balloons, keys and bracelet. Gestures also have click alternatives. The interactions are original FEEL implementations, not embeds or exact copies of another product. Upload your own authorized audio; no songs are bundled.
+- **Three more Cinema presets**: The Unwrapping, Bloom Slowly and Pocketful of Stars. Each has a different opening composition, interactive gift, and finale. Timed scenes wait for gift completion rather than racing ahead while a recipient is opening a gift; Next remains available.
+
+### Fine botanical art, character stickers, shapes and complete bouquets
+
+40 additional original generated and packaged assets: 9 individual floral stems, 9 retro character-pair stickers, 16 miniature keepsake illustrations, and **6 complete bouquets** (red roses, sunflowers/daisies, lavender/peonies, blue hydrangeas, white orchids/lilies, wildflowers). Legacy artwork is preserved so previous projects remain compatible.
+
+- **Elements → Sticker → Content → Choose a sticker**: choose from Fine botanical stems, Retro character companions, and Ready-made complete bouquets. Each is a separate image you can resize/rotate/layer, or give a click action. Use any complete bouquet as one image.
+- **Elements → Layered bouquet**: choose a floral combination, adjust each stem's variety, scale, angle, offset and ordering, optionally enable wrapping. Layer it behind a paper letter, then add individual foreground flowers on top. Group layers to move them together. Preset A Botanical Letter demonstrates this.
+- **Elements → Shape**: rectangle, rounded rectangle, circle, ellipse, heart, star, diamond, triangle, arch, blob, banner, wave, line and ring. Choose fill/gradient, stroke style, weight, blur, shadow and angle; resize, arrange and attach actions like any other layer.
+
+### Mobile layout
+
+In project Page settings → Layout (Studio), or Page settings → Mobile layout (Simple), choose one of:
+- **Preserve desktop composition**: proportional positions, sizes and overlap.
+- **Smart responsive arrangement**: reflow unrelated elements vertically, respect explicit groups and meaningful overlapping artwork, fit text and full-width backgrounds.
+- **Independent**: keep a separately editable phone composition. Old hand-designed mobile presets retain their independent frames. A manual mobile move, resize or rotation automatically selects Independent.
+
+A linked mobile arrangement updates when desktop geometry changes. Generating a new arrangement is undoable. The recipient switches at mobile viewport widths. Portrait and landscape, custom layout extremes, fonts, device/browser media permissions and deliberate layer overlap still require preview/testing.
+
+### Controls and accessibility
+
+Simple and Studio remain independent of format. Studio Appearance includes universal frame borders and applicable custom button geometry, colors and progress colors. Content exposes gift-specific materials, note paper, individual objects, images and messages. Native browser media controls are not fully themeable. The searchable guide and first-run tour include gifts, complete bouquets, mobile arrangement and publishing.
+
+### Sharing and the 20 MB issue
+
+- **Share → Download standalone HTML** exports the recipient only, with the built-in artwork actually referenced by the project and stationery texture assets; media is embedded. **Download GitHub Pages index.html** gives a deploy-ready file (use a separate public gift repository only if the content is safe to publish).
+- **Direct link** is still intended for lightweight projects. The URL embeds the project snapshot; the old 160 KB media threshold remains to prevent unwieldy links.
+- **Share → Publish hosted link (large media)** uses the optional publisher included in `publisher/`. It accepts snapshots up to 80 MiB (serialized size), gives unlisted short links, optional client-side password encryption, expiry and owner revocation. The dashboard shows approximate opens, not unique people. Local drafts remain offline. **No public publisher is automatically deployed.** See `publisher/README.md` before use. GitHub Pages cannot itself receive uploads or create stored projects.
+- For sensitive letters/photos choose password encryption or offline transfer; even unlisted links can be forwarded. Never commit personal project backups or publisher data.
+
+### Release verification
+
+`node --test tests/*.cjs` exercises the model, backwards compatibility, 33 presets, 41 widget types, 80 art assets, deterministic mobile layout, 344 DOM-contract render cases (all scenes in desktop/mobile editor and recipient modes), gift sequences, all 20 keepsake types, and a local HTTP publisher with a valid 20 MiB synthetic WAV fixture and password encryption, stats and revocation. The test environment had no usable Chromium executable, so this release was **not visually browser-verified or physically device-tested**. The DOM harness does not simulate real CSS layout, native media playback, drag physics or Safari differences. Before committing, perform the browser checklist in `TESTING.md`.
+
+## New in v3.3 — Easier editing and distinct Cinema designs
+
+- Select Hold to open → Content → Customize button & progress colors, or choose Appearance directly. Change the round button fill, heart/text, border, progress fill and track independently of the surrounding element background. Scratch cards and other applicable custom controls have corresponding colours. Native browser media controls are not themeable. Enter HEX (#RRGGBB or #RGB) or RGB (e.g. rgb(35, 216, 173)), then Enter or Tab; use the picker or expandable swatches. Reset returns to the inherited style.
+- On a layered canvas, eight double-arrow handles resize the selected element. Drag its upright rotation button for continuous rotation, click for 15° turns, or hold Shift while rotating for 15° increments. Duplicate or delete directly from the toolbar. Undo restores changes. Studio → Layout offers exact geometry/rotation, and mobile rotation is independent when mobile layouts are enabled. Rotation can intentionally extend artwork past the canvas; the recipient sees only what is inside the canvas boundary.
+- Click-to-add looks for unoccupied space without taking away free positioning. For the soundtrack widget, use Content → Manage songs → Fit frame to songs after adding or removing tracks. This adjusts the selected frame, not surrounding layers; undo is available.
+- Settings are grouped by context. Simple keeps Content, Appearance and Message controls focused; Studio exposes Design, Layout, Motion, Scene/Chapter, Entry and Messages at project level and full per-element tabs. Collapse sections, expand all, or search the current tab. Free, Grid and Snap are separate editing modes; Alt temporarily bypasses Snap. Controls keep the same underlying project state.
+- Seven Cinema presets include the two existing films and five distinct additions: One Day, All Yours (celebration), The Space Between Words (apology), The Memory Reel (analog memory montage), A Thousand Little Stars (celestial), and Bloom, With Love (botanical). Each has a custom opening arrangement, independent mobile frames, original text, interactive finale and motion cues. Four of the five have timed, noninteractive interludes; the apology intentionally waits for the reader. The creator can adjust all timings or turn off automatic advance. No copyrighted music is included.
+- The always-available Studio guide and searchable help explain custom control colours, selection handles, settings groups, and soundtrack fitting. Earlier projects and link snapshots remain supported. Run the model regression tests with `node --test tests/*.cjs`.
+
+## Included from v3.2 — FEEL identity and opening experience
 
 - The new angular, custom FEEL wordmark (concept 11) replaces the previous heart mark. A matching double-E favicon is used in the Studio, hosted recipient pages and newly generated standalone keepsakes. The vector master artwork is provided as `assets/feel-wordmark.svg` and `assets/feel-icon.svg`.
 - Every fresh opening (including a refresh, a shared link or a QR code) starts with the FEEL logo, followed by **Emotions : FEEL : Expressed**. The logo enlarges into a brief cinematic transition. In normal conditions it takes about two seconds; a small Skip intro button or Escape dismisses it immediately. Reduced-motion mode shows a short static logo without the zoom.
@@ -46,20 +127,20 @@ One backward-compatible release, with the existing Canvas and Storybook editors,
 - **Publishing quality check:** Share → Run publishing quality check (also available from recipient Preview). Flags missing/unsupported media references, invalid actions, potentially too-small frames, likely text overlaps, desktop/mobile overflow, late timing, and share size. Jump to a flagged scene or layer. Checks are advisory and do not modify your design. Intentional layering and scrollable content may be warned about, and remote image/audio/video URLs are not verified for reachability or permissions.
 - **A Film of Little Secrets:** an original four-chapter editable example containing timed photos and text, a celestial wish, a blooming rose and a four-page scratchbook. Includes independent mobile layouts. No songs are bundled; use authorized uploads or direct media links.
 
-All 21 complete presets, 36 element types, 17 stationery styles, 18 floral stickers, 24 atmosphere effects, local Magic Design, and prior sharing/export options remain available.
+The original 26 complete presets, 36 original element types, 17 stationery styles, 18 original floral stickers, 24 atmosphere effects, local Magic Design, and prior sharing/export options remain available, alongside the v4.0 additions.
 
 ### Existing GitHub users: one update
 
 1. Back up valuable drafts with Projects → Export JSON (do not add private backups to a public repository).
-2. Extract the **v3.2 GitHub ZIP** into the **existing cloned repository folder**, replacing matching files. Keep your hidden .git directory, and ensure the root contains index.html and view.html (do not nest files inside an extra folder).
+2. Extract the **v4.2.2 GitHub ZIP** into the **existing cloned repository folder**, replacing matching files. Keep your hidden .git directory, and ensure the root contains index.html and view.html (do not nest files inside an extra folder).
 3. From PowerShell opened in that repository, run:
 
     git status
     git add -A
-    git commit -m "Upgrade FEEL Studio to v3.2"
+    git commit -m "Upgrade FEEL Studio to v4.2.2"
     git push origin main
 
-4. Allow GitHub Pages to rebuild, then hard-refresh with Ctrl+F5. Existing links remain snapshots and can still open using the upgraded viewer. Update the creator and viewer together. GitHub Pages has no upload server; short share links encode the snapshot, and large projects use standalone HTML. Browser-side HTML, CSS, and JavaScript are viewable even if the repository itself is private.
+4. Allow GitHub Pages to rebuild, then hard-refresh with Ctrl+F5. Existing links remain snapshots and can still open using the upgraded viewer. Update the creator and viewer together. GitHub Pages has no upload server; direct links encode the snapshot, and large projects use standalone HTML or a separately configured hosted publisher. Browser-side HTML, CSS, and JavaScript are viewable even if the repository itself is private.
 
 ## Included from v2.3 — stationery, cinema and Magic Design
 
