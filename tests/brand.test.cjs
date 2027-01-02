@@ -27,7 +27,7 @@ function harness({reduced=false,studio=false,skin=null}={}){
 test('wordmark, favicon and document entry points use the one FEEL identity',()=>{
  assert.equal(read('assets/feel-wordmark.svg').trim(),B.wordmark('#19181b'));
  assert.equal(read('assets/feel-icon.svg').trim(),B.icon);
- for(const f of ['index.html','view.html']){const doc=read(f);assert.ok(doc.includes(B.faviconTag()));assert.ok(doc.includes('<body><script src="assets/brand.js"></script>'))}
+ for(const f of ['index.html','view.html']){const doc=read(f);assert.ok(doc.includes(B.faviconTag()));assert.match(doc,/<body><script src="assets\/brand\.js(?:\?v=[a-f0-9]+)?"><\/script>/)}
  assert.ok(read('index.html').includes(B.wordmark()));assert.match(read('view.js'),/hashchange.*location\.reload/);
  assert.match(read('studio.js'),/initialize\(\)\.finally\(\(\)=>globalThis\.FEEL_BRAND\?\.ready\(\)\)/);
 });
@@ -56,6 +56,7 @@ function assertPortable(doc){
 }
 test('normal and encrypted standalone downloads contain valid self-contained brand and viewer scripts',async()=>{
  const s=read('studio.js'),p=M.template('love-note'),snippet=s.slice(s.indexOf('const cleanJSON='),s.indexOf('async function copy('));
+ globalThis.FEEL_EXPORT=require('../gift-export.js');
  let output='',name='';
  const make=new Function('M','p','window','EXPERIENCE_CSS','renderExperience','download','notify','slug',snippet+'\nreturn exportHTML');
  const exporter=make(M,p,{FEEL_IMAGES:[],FEEL_FONT_CSS:''},EXPERIENCE_CSS,renderExperience,(html,file)=>{output=html;name=file},str=>{throw Error(str)},()=> 'example');

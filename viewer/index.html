@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" data-feel-viewer>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf6ef"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>FEEL Viewer</title><link rel="icon" href="../assets/feel-icon.svg" type="image/svg+xml"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="viewer.css">
+<script defer src="../assets/presets.js"></script><script defer src="../assets/export-fonts.js"></script><script defer src="../model.js"></script><script defer src="../gift-package.js"></script><script defer src="../gift-export.js"></script><script defer src="../renderer.js"></script><script defer src="transit.js"></script><script defer src="viewer.js"></script>
+</head>
+<body><script src="../assets/brand.js"></script>
+<main id="experience">
+ <section class="viewer-home" id="viewer-home">
+  <div class="viewer-top"><img src="../assets/feel-wordmark.svg" alt="FEEL" width="94"><button id="viewerHelp" class="viewer-text" type="button">Help</button></div>
+  <div class="viewer-card" id="viewer-drop">
+   <div class="viewer-envelope" aria-hidden="true"><svg viewBox="0 0 100 76"><rect x="5" y="9" width="90" height="61" rx="8" fill="#f6e8dd" stroke="#b99080"/><path d="M6 14 50 45 94 14M6 64 35 36M94 64 65 36" fill="none" stroke="#b99080" stroke-width="1.5"/><circle cx="50" cy="45" r="12" fill="#953c4c"/><path d="M50 49c-12-8-3-15 0-7 3-8 12-1 0 7" fill="#fbe9db"/></svg></div>
+   <h1>Something made for you.</h1>
+   <p>Open your FEEL gift.</p>
+   <button class="viewer-primary" id="openGift" type="button">Open gift</button>
+   <input id="giftFile" type="file" accept=".feel,application/vnd.feel.gift" hidden>
+   <button class="viewer-text" id="installViewer" type="button" hidden>Get FEEL Viewer</button>
+   <p id="viewerStatus" role="status" aria-live="polite" class="viewer-status"></p>
+  </div>
+ </section>
+</main>
+<dialog id="viewerDialog" class="viewer-dialog"><div id="viewerDialogContent"></div><button class="viewer-text" id="closeViewerDialog" type="button">Close</button></dialog>
+</body></html>

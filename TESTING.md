@@ -1,3 +1,7 @@
+# FEEL verification history
+
+For v4.3 release candidate and its additional tests, see **TESTING-v4.3.md**. The v4.2.2 baseline below is retained for regression context.
+
 # FEEL 4.2.2 release verification
 
 ## Automated

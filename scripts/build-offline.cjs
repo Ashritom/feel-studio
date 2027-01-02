@@ -1,10 +1,10 @@
 const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
-let doc=read('index.html').replace('<script src="assets/brand.js"></script>',require('../assets/brand.js').scriptTag());
+let doc=read('index.html').replace(/<script src="assets\/brand\.js(?:\?v=[a-f0-9]+)?"><\/script>/,require('../assets/brand.js').scriptTag());
 const fonts=[['Studio','dm.ttf',400],['Studio','dm-bold.ttf',700],['Editorial','cormorant.ttf',400]];
 const css=read('studio.css').replace(/@font-face\{[^}]+\}/g,'')+fonts.map(([name,file,weight])=>'@font-face{font-family:'+name+';font-weight:'+weight+';src:url(data:font/ttf;base64,'+fs.readFileSync(path.join(root,'assets',file)).toString('base64')+')}').join('');
-doc=doc.replace('<link rel="stylesheet" href="studio.css">','<style>'+css+'</style>').replace(/<script defer src="[^"]+"><\/script>/g,'');
-const source=['assets/presets.js','assets/export-fonts.js','model.js','assets/qr.js','renderer.js','studio.js'].map(file=>file==='renderer.js'?read(file).replace('style.textContent=EXPERIENCE_CSS','style.textContent=EXPERIENCE_CSS+(globalThis.FEEL_FONT_CSS||"")'):read(file)).join('\n').replace(/<\/script/gi,'<\\/script');
+doc=doc.replace(/<link rel="stylesheet" href="studio\.css(?:\?v=[a-f0-9]+)?">/,'<style>'+css+'</style>').replace(/<script defer src="[^"]+"><\/script>/g,'');
+const source=['assets/presets.js','assets/export-fonts.js','model.js','assets/qr.js','gift-package.js','gift-export.js','gift-sharing.js','gift-html.js','renderer.js','studio.js'].map(file=>file==='renderer.js'?read(file).replace('style.textContent=EXPERIENCE_CSS','style.textContent=EXPERIENCE_CSS+(globalThis.FEEL_FONT_CSS||"")'):read(file)).join('\n').replace(/<\/script/gi,'<\\/script');
 doc=doc.replace('</body>','<script>'+source+'</script></body>');
 const filename=process.argv[2]||path.join(root,'FEEL-Studio-Offline.html');fs.writeFileSync(filename,doc);
 console.log('Created '+filename+' ('+Buffer.byteLength(doc)+' bytes)');

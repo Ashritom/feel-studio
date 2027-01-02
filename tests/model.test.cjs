@@ -62,7 +62,7 @@ test('story blank mode preserves existing widget editing; custom soundtrack meta
   assert.deepEqual(await M.decode(await M.encode(p)),p);
 });
 test('all 18 botanical sticker assets are independently packaged WebP images',()=>{
-  global.window=global;require('../assets/presets.js');assert.equal(global.FEEL_IMAGES.length,96);
+  global.window=global;require('../assets/presets.js');assert.equal(global.FEEL_IMAGES.length,106);
   for(const src of global.FEEL_IMAGES.slice(18,36)){assert.ok(src.startsWith('data:image/webp;base64,'));const img=Buffer.from(src.split(',')[1],'base64');assert.equal(img.toString('ascii',0,4),'RIFF');assert.equal(img.toString('ascii',8,12),'WEBP');assert.ok(img.includes(Buffer.from('ALPH'))||img.includes(Buffer.from('VP8L')));}
 });
 test('stationery defaults migrate and all seventeen styles survive a shared link',async()=>{

@@ -1,0 +1,7 @@
+/* Same deploy, same shared source, same cache fingerprint. Run before packaging. */
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),root=path.resolve(__dirname,'..');
+const shared=[...fs.readdirSync(path.join(root,'assets')).filter(n=>!n.startsWith('LICENSE')).sort().map(n=>'assets/'+n),'model.js','gift-package.js','gift-export.js','gift-sharing.js','gift-html.js','renderer.js','studio.js','studio.css','feel-viewer/viewer.js','feel-viewer/viewer.css'];
+const hash=crypto.createHash('sha256');for(const name of shared){hash.update(name);hash.update(fs.readFileSync(path.join(root,name)))}for(const html of ['index.html','feel-viewer/index.html']){hash.update(html);hash.update(fs.readFileSync(path.join(root,html),'utf8').replace(/\?v=[a-f0-9]+/g,''))}const stamp=hash.digest('hex').slice(0,16);
+const entries=['index.html','feel-viewer/index.html'];
+let invalid=false;for(const page of entries){const filename=path.join(root,page),old=fs.readFileSync(filename,'utf8'),next=old.replace(/((?:src|href)=")((?:\.\.\/)?(?:[a-zA-Z0-9._-]+\/)*[a-zA-Z0-9._-]+\.(?:js|css))(?:(?:\?v=)[a-f0-9]+)?(")/g,(_,a,b,c)=>a+b+'?v='+stamp+c);if(old!==next){if(process.argv.includes('--check')){console.error(page+' needs synchronized release fingerprint '+stamp);invalid=true}else fs.writeFileSync(filename,next)}}
+if(invalid)process.exit(1);console.log('FEEL Studio + Viewer synchronized at '+stamp);

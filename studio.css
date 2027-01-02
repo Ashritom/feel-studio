@@ -179,3 +179,26 @@
 .group-tools.picking{background:var(--purple-light);border-color:#ac94e8}
 .group-tools.picking #groupSelectionBtn:not(:disabled){background:var(--purple);color:white}
 @media(max-width:800px){.group-tools{padding:5px 9px}.group-tools .canvas-tool{min-height:36px}}
+/* Sharing: one recommended path; advanced controls progressively disclosed. */
+.smart-share-main{display:grid;gap:12px;margin-bottom:15px}
+.smart-share-card{padding:14px 16px;border:1px solid var(--line);border-radius:10px;display:grid;gap:5px;background:var(--panel);color:var(--ink);overflow-wrap:anywhere;cursor:default}.smart-share-card .share-file-label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}.smart-share-card strong{color:var(--ink)}
+.smart-share-card small{color:var(--ink);opacity:.85;font-size:12px}
+.smart-share-steps,.smart-share-advanced{display:grid;gap:8px}
+.smart-share-more{border-top:1px solid var(--line,#ddd5d3);padding-top:14px}
+.smart-share-more summary{cursor:pointer;font-size:13px;font-weight:600;min-height:35px;padding:6px 0}
+.smart-share-more[open] summary{margin-bottom:8px}
+.smart-share-more .check-field{margin:8px 0}
+.smart-share-url{width:100%;min-height:68px;max-height:120px;resize:vertical;overflow-wrap:anywhere;word-break:break-all;font-size:12px}
+.smart-share-main .hint{margin:0}
+
+/* Slide selection and deletion are independent native buttons, including on touch screens. */
+.scene-card-control{display:flex;align-items:stretch;flex:none;min-width:0}
+.scene-card-control .scene-tab{border-radius:7px 0 0 7px;min-height:44px}
+.scene-delete{width:44px;min-width:44px;min-height:44px;border:1px solid #dfdce1;border-left:0;border-radius:0 7px 7px 0;background:#fff;color:#8b4251;font:600 23px/1 system-ui;display:grid;place-items:center;flex:none;padding:0;cursor:pointer}
+.scene-delete:hover:not(:disabled),.scene-delete:focus-visible{background:#fbe9ec;color:#9c233e;outline:2px solid #bd6174;outline-offset:-3px}
+.scene-delete:disabled{opacity:.35;cursor:default}
+.scene-card-control .scene-tab.active+.scene-delete{border-color:#7352ca;background:#f9f6ff}
+[data-skin=dark] .scene-delete{background:#2c2635;color:#f1b4c5;border-color:#52465f}
+[data-skin=dark] .scene-card-control .scene-tab.active+.scene-delete{background:#3a2e50;border-color:#a486e9}
+[data-skin=dark] .scene-delete:hover:not(:disabled),[data-skin=dark] .scene-delete:focus-visible{background:#4e2a3a;color:#ffdce5}
+@media(max-width:800px){.scene-card-control .scene-tab{min-width:112px;max-width:178px}.scene-delete{width:44px;min-width:44px}}

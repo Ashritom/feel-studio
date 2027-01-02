@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-feel-viewer>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' https: http: data: blob:; media-src 'self' https: http: data: blob:; frame-src https:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#faf7f3">
+<title>FEEL Viewer</title>
+<link rel="icon" href="../assets/feel-icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="viewer.css?v=a5dbee8abeaa3c01">
+<script defer src="../assets/presets.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="../assets/export-fonts.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="../model.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="../gift-package.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="../gift-html.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="../renderer.js?v=a5dbee8abeaa3c01"></script>
+<script defer src="viewer.js?v=a5dbee8abeaa3c01"></script>
+</head>
+<body><script src="../assets/brand.js?v=a5dbee8abeaa3c01"></script>
+<header id="top"><a href="./" aria-label="FEEL Viewer home"><img src="../assets/feel-wordmark.svg" alt="FEEL" width="104" height="40"></a><button id="help" type="button" class="text-button">Help</button></header>
+<main id="home">
+<section class="paper" id="drop">
+ <p class="eyebrow">FEEL VIEWER</p>
+ <h1>Something<br>made for you.</h1>
+ <p class="intro">Open the HTML gift someone sent you.</p>
+ <button id="select" type="button" class="primary"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 7h7l2 2h9v11H3z"/><path d="M12 11v6m-3-3h6"/></svg>Select gift</button>
+ <input id="file" type="file" hidden aria-label="Choose saved HTML gift">
+ <p class="hint">Save the attachment from your chat to Downloads or Files, then select it here.</p>
+ <p id="status" role="status" aria-live="polite"></p>
+ <progress id="progress" max="1" hidden></progress>
+ <form id="unlock" hidden><label for="password">Gift password</label><input id="password" type="password" required autocomplete="current-password"><button type="submit" class="primary">Open gift</button></form>
+</section>
+ <footer>Private by design. Your gift stays on this device.</footer>
+</main>
+<div id="recipient" hidden><button id="close" class="back" type="button" aria-label="Close gift">← <span>Open another gift</span></button><main id="experience"></main></div>
+<dialog id="help-dialog"><h2>Open your gift</h2><ol><li>In WhatsApp, download the HTML document. If available, use Save to Files or save it to Downloads.</li><li>Open FEEL Viewer in your browser and tap Select gift.</li><li>Choose the file in the system file picker. Renamed files are checked by their contents.</li></ol><p>No installation or upload is needed. If you cannot find the attachment, ask the sender to resend it as a document, then save it to a location your file picker can see.</p><form method="dialog"><button class="primary">Got it</button></form></dialog>
+</body>
+</html>
