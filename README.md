@@ -52,7 +52,7 @@ Studio and Viewer use the same renderer and synchronized asset fingerprints. Bot
 
 - Run `node scripts/stamp-release.cjs` after modifying shared runtime files.
 - Run `node scripts/stamp-release.cjs --check` and `node --test tests/*.test.cjs` before publishing.
-- Use the separate [QA site](https://ashritom.github.io/feel-studio-qa/) and its [Viewer](https://ashritom.github.io/feel-studio-qa/feel-viewer/) for release checks.
+- Use the separate [Testing Studio](https://ashritom.github.io/feel-studio-testing/) and its [Testing Viewer](https://ashritom.github.io/feel-studio-testing/feel-viewer/) for release checks.
 - Keep the original production repository's history and tag its stable revision before promoting a verified build.
 
 See [v4.4.3 release checks](QA-v4.4.3.md) and [historical release notes](RELEASE-HISTORY.md). The historic notes include earlier sharing workflows that are not the current default.
