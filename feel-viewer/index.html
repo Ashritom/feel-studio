@@ -5,20 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' https: http: data: blob:; media-src 'self' https: http: data: blob:; frame-src https:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' https: http: data: blob:; media-src 'self' https: http: data: blob:; frame-src https:; connect-src 'self' https:; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#faf7f3">
 <title>FEEL Viewer</title>
 <link rel="icon" href="../assets/feel-icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="viewer.css?v=a5dbee8abeaa3c01">
-<script defer src="../assets/presets.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="../assets/export-fonts.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="../model.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="../gift-package.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="../gift-html.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="../renderer.js?v=a5dbee8abeaa3c01"></script>
-<script defer src="viewer.js?v=a5dbee8abeaa3c01"></script>
+<link rel="stylesheet" href="viewer.css?v=d009749777b7f65a">
+<script defer src="../assets/presets.js?v=d009749777b7f65a"></script>
+<script defer src="../assets/export-fonts.js?v=d009749777b7f65a"></script>
+<script defer src="../model.js?v=d009749777b7f65a"></script>
+<script defer src="../gift-package.js?v=d009749777b7f65a"></script>
+<script defer src="../gift-html.js?v=d009749777b7f65a"></script>
+<script defer src="../renderer.js?v=d009749777b7f65a"></script>
+<script defer src="viewer.js?v=d009749777b7f65a"></script>
+<link rel="stylesheet" href="../assets/feedback.css?v=d009749777b7f65a">
+<script defer src="../assets/feedback-config.js?v=d009749777b7f65a"></script>
+<script defer src="../assets/feedback.js?v=d009749777b7f65a"></script>
+<script defer src="../assets/usage-analytics.js?v=d009749777b7f65a"></script>
 </head>
-<body><script src="../assets/brand.js?v=a5dbee8abeaa3c01"></script>
+<body><script src="../assets/brand.js?v=d009749777b7f65a"></script>
 <header id="top"><a href="./" aria-label="FEEL Viewer home"><img src="../assets/feel-wordmark.svg" alt="FEEL" width="104" height="40"></a><button id="help" type="button" class="text-button">Help</button></header>
 <main id="home">
 <section class="paper" id="drop">
@@ -32,9 +36,9 @@
  <progress id="progress" max="1" hidden></progress>
  <form id="unlock" hidden><label for="password">Gift password</label><input id="password" type="password" required autocomplete="current-password"><button type="submit" class="primary">Open gift</button></form>
 </section>
- <footer>Private by design. Your gift stays on this device.</footer>
+ <footer>Private by design. Your gift stays on this device.<div class="feel-feedback-footer"><button type="button" class="feel-viewer-action feel-feedback-entry" data-feel-rate hidden>★ Rate &amp; review</button><a href="../reviews/" data-feel-reviews hidden>Community reviews</a><button type="button" class="feel-viewer-action feel-feedback-entry" data-feel-analytics hidden>Privacy settings</button></div></footer>
 </main>
-<div id="recipient" hidden><button id="close" class="back" type="button" aria-label="Close gift">← <span>Open another gift</span></button><main id="experience"></main></div>
+<div id="recipient" hidden><button id="close" class="back" type="button" aria-label="Close gift">← <span>Finish viewing</span></button><button type="button" class="feel-viewer-rate-floating feel-viewer-action" data-feel-rate hidden aria-label="Rate and review FEEL">★ Review</button><main id="experience"></main><section id="feel-view-end" class="feel-view-end" hidden><p>Finished viewing your gift?</p><button type="button" class="feel-viewer-action" id="feel-finish-viewing">Finish viewing &amp; leave feedback</button><button type="button" class="feel-viewer-action" data-feel-rate hidden>Rate &amp; review</button></section></div>
 <dialog id="help-dialog"><h2>Open your gift</h2><ol><li>In WhatsApp, download the HTML document. If available, use Save to Files or save it to Downloads.</li><li>Open FEEL Viewer in your browser and tap Select gift.</li><li>Choose the file in the system file picker. Renamed files are checked by their contents.</li></ol><p>No installation or upload is needed. If you cannot find the attachment, ask the sender to resend it as a document, then save it to a location your file picker can see.</p><form method="dialog"><button class="primary">Got it</button></form></dialog>
 </body>
 </html>

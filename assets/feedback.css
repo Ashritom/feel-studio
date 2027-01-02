@@ -1,0 +1,36 @@
+.feel-feedback-dialog{box-sizing:border-box;width:min(520px,calc(100vw - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:24px;border:1px solid #e4d7e8;border-radius:22px;background:#fff8f2;color:#2e2535;box-shadow:0 24px 80px #170e25aa;font:400 16px/1.5 system-ui,-apple-system,sans-serif;overflow:auto}
+.feel-feedback-dialog::backdrop{background:#16101cb8;backdrop-filter:blur(5px)}
+.feel-feedback-dialog .feel-feedback-heading{display:flex;align-items:flex-start;gap:16px;justify-content:space-between}
+.feel-feedback-dialog h2{margin:0;font:600 24px/1.2 system-ui,sans-serif;color:#2e2535}
+.feel-feedback-dialog .feel-feedback-description{margin:16px 0 22px;color:#574e5c}
+.feel-feedback-dialog .feel-feedback-close{flex:none;background:transparent;border:none;color:#48364d;font-size:28px;line-height:1;min-height:40px;min-width:40px;cursor:pointer}
+.feel-feedback-dialog .feel-feedback-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.feel-feedback-dialog .feel-feedback-primary,.feel-feedback-dialog .feel-feedback-secondary{border-radius:12px;padding:12px 16px;font:600 15px system-ui;cursor:pointer}
+.feel-feedback-dialog .feel-feedback-primary{border:1px solid #6244a0;background:#6244a0;color:white}
+.feel-feedback-dialog .feel-feedback-secondary{border:1px solid #cdbbd5;background:transparent;color:#3a2c44}
+.feel-feedback-dialog .feel-feedback-link{color:#6244a0;text-decoration:underline;font-size:14px}
+.feel-feedback-dialog.feel-feedback-expanded{width:min(760px,calc(100vw - 24px));padding:16px}
+.feel-feedback-dialog .feel-feedback-frame{display:block;width:100%;height:min(65dvh,650px);border:none;background:white;border-radius:12px;margin:8px 0 16px}
+.feel-feedback-dialog :focus-visible{outline:3px solid #9863cd;outline-offset:3px}
+[data-feel-rate][hidden],[data-feel-reviews][hidden]{display:none!important}
+.feel-feedback-entry{font:inherit;cursor:pointer}
+.feel-feedback-footer{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:12px 0}
+.feel-feedback-footer a{color:inherit;text-decoration:underline}
+@media(max-width:420px){.feel-feedback-dialog{padding:18px}.feel-feedback-dialog h2{font-size:21px}.feel-feedback-dialog .feel-feedback-primary,.feel-feedback-dialog .feel-feedback-secondary{flex:1}}
+[data-feel-analytics][hidden]{display:none!important}
+.feel-usage-panel{position:fixed;z-index:12000;bottom:16px;right:16px;box-sizing:border-box;width:min(400px,calc(100vw - 32px));padding:14px;border:1px solid #d6c4e4;border-radius:15px;background:#fff8f2;color:#34283b;box-shadow:0 8px 32px #170e2540;font:14px/1.4 system-ui,sans-serif}
+.feel-usage-panel p{margin:0 0 10px;color:#34283b}
+.feel-usage-panel button{padding:9px 12px;margin:0 7px 4px 0;background:#6244a0;color:white;border:1px solid #6244a0;border-radius:8px;cursor:pointer;font:600 13px system-ui}
+.feel-usage-panel button+button{background:transparent;color:#48364d}
+.feel-usage-panel a{color:#6244a0;display:inline-block;font-size:12px;text-decoration:underline}
+.feel-download-invite{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-top:14px;padding:12px;border:1px solid #cdbbd5;border-radius:12px;font-size:13px}
+.feel-download-invite button{padding:8px 12px;border:1px solid #baa5cc;border-radius:10px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-weight:600}
+.feel-viewer-action{border:1px solid #dac8ce;background:#fffdfa;color:#883b50;border-radius:10px;padding:9px 14px;min-height:40px;font:600 13px system-ui;cursor:pointer}
+.feel-viewer-rate-floating{position:fixed;top:max(10px,env(safe-area-inset-top));right:10px;z-index:9999;box-shadow:0 4px 16px #0002;background:#fffdf7ed}
+.feel-view-end{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px;padding:20px 16px;background:#fffdfa;color:#38272b;border-top:1px solid #eadfda;text-align:center}
+.feel-view-end p{margin:0;font-size:14px}
+[data-feel-finish][hidden],#feel-view-end[hidden]{display:none!important}
+@media(max-width:500px){.feel-view-end p{flex-basis:100%}.feel-viewer-rate-floating{padding:8px 10px;font-size:12px}}
+[data-feel-studio] .sidebar-bottom{height:auto;min-height:48px;flex-wrap:wrap;gap:2px 4px;padding:4px 8px}
+[data-feel-studio] .sidebar-bottom .feel-feedback-entry{font-size:12px;padding:6px;min-height:32px}
+[data-feel-studio] .mobile-toolbar [data-feel-rate]{font-weight:600}

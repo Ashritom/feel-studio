@@ -3,10 +3,14 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f3">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2213%22%20fill%3D%22%2319181b%22%2F%3E%3Cpath%20fill%3D%22%23faf6ef%22%20d%3D%22M9%2014H30V19H14V45H30V50H9Z%20M14%2029H30L14%2038Z%20M34%2014H55V19H39V45H55V50H34Z%20M39%2029H55L39%2038Z%22%2F%3E%3C%2Fsvg%3E"><title>FEEL — Personal storytelling studio</title>
-<link rel="stylesheet" href="studio.css?v=a5dbee8abeaa3c01">
-<script defer src="assets/presets.js?v=a5dbee8abeaa3c01"></script><script defer src="assets/export-fonts.js?v=a5dbee8abeaa3c01"></script><script defer src="model.js?v=a5dbee8abeaa3c01"></script><script defer src="assets/qr.js?v=a5dbee8abeaa3c01"></script><script defer src="gift-package.js?v=a5dbee8abeaa3c01"></script><script defer src="gift-export.js?v=a5dbee8abeaa3c01"></script><script defer src="gift-sharing.js?v=a5dbee8abeaa3c01"></script><script defer src="gift-html.js?v=a5dbee8abeaa3c01"></script><script defer src="renderer.js?v=a5dbee8abeaa3c01"></script><script defer src="studio.js?v=a5dbee8abeaa3c01"></script>
+<link rel="stylesheet" href="studio.css?v=d009749777b7f65a">
+<script defer src="assets/presets.js?v=d009749777b7f65a"></script><script defer src="assets/export-fonts.js?v=d009749777b7f65a"></script><script defer src="model.js?v=d009749777b7f65a"></script><script defer src="assets/qr.js?v=d009749777b7f65a"></script><script defer src="gift-package.js?v=d009749777b7f65a"></script><script defer src="gift-export.js?v=d009749777b7f65a"></script><script defer src="gift-sharing.js?v=d009749777b7f65a"></script><script defer src="gift-html.js?v=d009749777b7f65a"></script><script defer src="renderer.js?v=d009749777b7f65a"></script><script defer src="studio.js?v=d009749777b7f65a"></script>
+<link rel="stylesheet" href="assets/feedback.css?v=d009749777b7f65a">
+<script defer src="assets/feedback-config.js?v=d009749777b7f65a"></script>
+<script defer src="assets/feedback.js?v=d009749777b7f65a"></script>
+<script defer src="assets/usage-analytics.js?v=d009749777b7f65a"></script>
 </head>
-<body><script src="assets/brand.js?v=a5dbee8abeaa3c01"></script>
+<body><script src="assets/brand.js?v=d009749777b7f65a"></script>
 <div class="app">
 <header class="topbar">
  <div class="brand" aria-label="FEEL Studio"><span class="brand-name"><span class="feel-wordmark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 221 64" fill="currentColor" aria-hidden="true" focusable="false"><path d="M0 0H50V10H10V64H0Z M10 24H50L10 44Z M57 0H107V10H67V54H107V64H57Z M67 24H107L67 44Z M114 0H164V10H124V54H164V64H114Z M124 24H164L124 44Z M171 0H181V54H221V64H171Z"/></svg></span><small>STUDIO</small></span></div>
@@ -19,7 +23,7 @@
  <aside id="leftPanel" class="sidebar left-sidebar">
    <div class="side-tabs" role="tablist"><button data-tab="presets" class="active"><span>▧</span> Presets</button><button data-tab="themes"><span>◉</span> Themes</button><button data-tab="elements"><span>⊞</span> Elements</button><button data-tab="layers"><span>▤</span> Layers</button></div>
    <div id="leftContent" class="left-content"></div>
-   <div class="sidebar-bottom"><button id="helpBtn" class="ghost help"><span>?</span> Studio guide</button><span class="version">v4.4.3</span></div>
+   <div class="sidebar-bottom"><button type="button" class="ghost help feel-feedback-entry" data-feel-rate hidden>★ Rate &amp; review</button><button type="button" class="ghost help feel-feedback-entry" data-feel-finish hidden>Finish session</button><button id="helpBtn" class="ghost help"><span>?</span> Studio guide</button><span class="version">v4.4.3</span></div>
  </aside>
  <section class="stage">
   <div class="stage-tools"><div class="scene-name"><span class="scene-dot"></span><strong id="sceneName">The opening</strong><span id="sceneCount">Scene 1 of 2</span></div><div class="device-switch"><button data-device="desktop" class="active" title="Desktop preview">▱ <span>Desktop</span></button><button data-device="mobile" title="Mobile preview">▯ <span>Mobile</span></button></div><div class="stage-right"><button id="freeModeBtn" class="canvas-tool" title="Free move: no guides or snapping" aria-label="Free mode">▣ <span>Free</span></button><button id="gridBtn" class="canvas-tool" title="Grid guides without snapping" aria-label="Grid mode">▦ <span>Grid</span></button><button id="snapBtn" class="canvas-tool" title="Snap movement to grid" aria-label="Snap mode">⊙ <span>Snap</span></button><button id="pageSettingsBtn" class="ghost small">⚙ <span>Page settings</span></button></div></div>
@@ -29,7 +33,7 @@
  </section>
  <aside id="rightPanel" class="sidebar right-sidebar"><div class="inspector-top"><div><span class="eyebrow" id="inspectorKind">EXPERIENCE</span><h2 id="inspectorTitle">Design settings</h2></div><button id="deselectBtn" class="icon-btn" title="Page design" aria-label="Page design">⚙</button></div><div id="inspectorTabs" class="inspector-tabs"></div><div class="inspector-search"><label class="visually-hidden" for="settingsQuery">Search current settings tab</label><input id="settingsQuery" type="search" placeholder="Find a setting in this tab…" autocomplete="off"><button id="settingsClear" class="ghost" type="button" aria-label="Clear settings search" hidden>×</button></div><div id="inspectorContent" class="inspector-content"></div></aside>
 </main>
-<nav class="mobile-toolbar"><button data-mobile="left">⊞ Elements</button><button data-mobile="canvas" class="active">▱ Canvas</button><button data-mobile="right">⚙ Settings</button><button id="mobileHelpBtn" type="button" aria-label="Open Studio guide">? Help</button></nav>
+<nav class="mobile-toolbar"><button data-mobile="left">⊞ Elements</button><button data-mobile="canvas" class="active">▱ Canvas</button><button data-mobile="right">⚙ Settings</button><button type="button" data-feel-rate hidden aria-label="Rate and review FEEL">★ Review</button><button id="mobileHelpBtn" type="button" aria-label="Open Studio guide">? Help</button></nav>
 </div>
 <div id="overlayRoot"></div><div id="toast" role="status" aria-live="polite"></div>
 </body></html>
